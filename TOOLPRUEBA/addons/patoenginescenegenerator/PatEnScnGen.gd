@@ -12,11 +12,9 @@ func _disable_plugin() -> void:
 	pass
 
 
-func _enter_tree() -> void:
-	# Initialization of the plugin goes here.
-	pass
+func _enter_tree():
+	# add_custom_type(nombre, tipo_base, script, icono)
+	add_custom_type("GameSceneNode", "Node", preload("res://addons/patoenginescenegenerator/CustomNodes/GameSceneNode.gd"), preload("res://icon.svg"))
 
-
-func _exit_tree() -> void:
-	# Clean-up of the plugin goes here.
-	pass
+func _exit_tree():
+	remove_custom_type("GameSceneNode")

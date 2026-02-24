@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://nfs8cg4rvkyq"]
+
+[ext_resource type="Script" uid="uid://dn5mpl3ml0e05" path="res://addons/patoenginescenegenerator/CustomNodes/GameSceneNode.gd" id="1_bj1il"]
+[ext_resource type="Script" uid="uid://6pymribnpweo" path="res://addons/patoenginescenegenerator/CustomNodes/EntityNode.gd" id="2_8qtaw"]
+
+[node name="GameSceneNode" type="Node" unique_id=65698748 node_paths=PackedStringArray("Entities")]
+script = ExtResource("1_bj1il")
+Entities = {
+"EntityNode": NodePath("EntityNode"),
+"Manolo": NodePath("Manolo"),
+"Paco": NodePath("Paco")
+}
+metadata/_custom_type_script = "uid://dn5mpl3ml0e05"
+
+[node name="Manolo" type="Node" parent="." unique_id=1893590456]
+script = ExtResource("2_8qtaw")
+metadata/_custom_type_script = "uid://6pymribnpweo"
+
+[node name="Paco" type="Node" parent="." unique_id=53594737]
+script = ExtResource("2_8qtaw")
+metadata/_custom_type_script = "uid://6pymribnpweo"
+
+[node name="EntityNode" type="Node" parent="." unique_id=2036759102]
+script = ExtResource("2_8qtaw")
+metadata/_custom_type_script = "uid://6pymribnpweo"
